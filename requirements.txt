@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+uiautomator2
+adbutils
+playwright
+requests
